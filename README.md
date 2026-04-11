@@ -88,6 +88,12 @@
       alt="C++"
     />
   </a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">
+    <img
+      src="https://img.shields.io/badge/c%23-512BD4.svg?style=for-the-badge&logo=.net&logoColor=white"
+      alt="C#"
+    />
+  </a>
   <a href="https://go.dev">
     <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   </a>
