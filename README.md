@@ -1,33 +1,3 @@
-<h1 align="center">
-  Hi
-  <img
-    src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
-    width="50"
-    height="50"
-    alt="waving hand"
-  />, I'm Tom Mendy
-</h1>
-
-<h2>
-  Connect with me
-  <img
-    src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif"
-    width="100"
-    alt="handshake"
-  />
-</h2>
-
-<p align="center">
-  <a href="https://linkedin.com/in/tom-mendy" target="blank"
-    ><img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg"
-      alt="tom-mendy"
-      height="30"
-      width="30"
-  /></a>
-</p>
-
-
 <h2 style="display: flex; text-align: center; gap: 10px">
   My GitHub Stats
   <img
