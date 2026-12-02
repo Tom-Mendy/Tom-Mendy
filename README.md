@@ -28,8 +28,8 @@
   <div style="text-align: center">
     <img
       style="margin: auto"
-      src="https://github-readme-stats.vercel.app/api/wakatime?username=Tom_Mendy&layout=compact&theme=transparent"
-      alt="Wakatime Stats"
+      src="./profile/wakapi.svg"
+      alt="All-time Wakapi coding statistics"
     />
   </div>
 </div>
