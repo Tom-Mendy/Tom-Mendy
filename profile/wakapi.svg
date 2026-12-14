@@ -10,11 +10,11 @@
   </style>
   <rect x="1" y="1" width="498" height="208" rx="6" fill="none" stroke="currentColor" stroke-opacity=".22"/>
   <text class="heading" x="24" y="31">Wakapi · All-time coding activity</text>
-  <text class="subtitle" x="24" y="55">1,545h 12m total</text>
+  <text class="subtitle" x="24" y="55">1,544h 58m total</text>
   <g><title>TSX</title><text x="24" y="91">TSX</text><text class="duration" x="228" y="91">223h 05m</text></g>
   <g><title>YAML</title><text x="254" y="91">YAML</text><text class="duration" x="458" y="91">176h 26m</text></g>
   <g><title>Typescript</title><text x="24" y="116">Typescript</text><text class="duration" x="228" y="116">168h 18m</text></g>
-  <g><title>Markdown</title><text x="254" y="116">Markdown</text><text class="duration" x="458" y="116">135h 08m</text></g>
+  <g><title>Markdown</title><text x="254" y="116">Markdown</text><text class="duration" x="458" y="116">134h 55m</text></g>
   <g><title>C++</title><text x="24" y="141">C++</text><text class="duration" x="228" y="141">102h 41m</text></g>
   <g><title>Json</title><text x="254" y="141">Json</text><text class="duration" x="458" y="141">74h 52m</text></g>
   <g><title>Java</title><text x="24" y="166">Java</text><text class="duration" x="228" y="166">70h 17m</text></g>
